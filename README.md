@@ -91,3 +91,8 @@ A multilingual PWA covering all 100 names — Allah and the 99 beautiful names �
 `index.html` + `name.html` (list & details), `app.js` / `name.js` / `shared.js`, `style.css`, `json/` data, `voices/` `images/` `cards/` `icons/` media.
 
 Data source: the isokoon.com public API (fetched 2026-04-24).
+
+
+## «99 исм» ва «100 исм» ҳақида изоҳ
+
+Сарлавҳада машҳур анъанавий ифода сифатида «99 исм» учраши мумкин; ушбу иловадаги **100 та ёзув** «Аллоҳ» исми алоҳида киритилгани сабабли 100 тани ташкил этади.
